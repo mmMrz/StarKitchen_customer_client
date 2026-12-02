@@ -1,0 +1,11 @@
+# 调试运行
+cd customer
+flutter pub get
+flutter run -d chrome --dart-define=BASE_URL=http://192.168.5.2:8000
+./scripts\run.ps1
+
+# 打 Web 静态包
+flutter build web --dart-define=BASE_URL=http://192.168.5.2:8000
+
+# 后期打 Android APK
+flutter build apk --release --dart-define=BASE_URL=http://192.168.5.2:8000
